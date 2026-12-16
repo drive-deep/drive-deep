@@ -1,0 +1,105 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#09131F"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 60) rotate(30) scale(420 220)">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 260) rotate(-20) scale(380 200)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="60" y1="90" x2="540" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <!-- Base & Glows -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glowCyan)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glowEmerald)"/>
+
+  <!-- Subtle Outer Border & Top Accent Bar -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.25" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accentLine)"/>
+
+  <!-- Decorative Packet / Network Topology Nodes (Right Side) -->
+  <g opacity="0.85">
+    <rect x="760" y="42" width="388" height="236" rx="12" fill="#0B1220" fill-opacity="0.85" stroke="#1E3A5F" stroke-width="1.2"/>
+    <!-- Terminal Window Header -->
+    <rect x="760" y="42" width="388" height="30" rx="12" fill="#111C30"/>
+    <rect x="760" y="60" width="388" height="12" fill="#111C30"/>
+    <circle cx="780" cy="57" r="5" fill="#EF4444"/>
+    <circle cx="797" cy="57" r="5" fill="#F59E0B"/>
+    <circle cx="814" cy="57" r="5" fill="#10B981"/>
+    <text x="836" y="61" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">prabhat@sys-arch:~/edge-ngfw</text>
+
+    <!-- Terminal Lines -->
+    <text x="778" y="96" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">$</text>
+    <text x="794" y="96" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">whoami --verbose</text>
+
+    <text x="778" y="122" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">role</text>
+    <text x="862" y="122" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">: Senior Backend &amp; Security Eng</text>
+
+    <text x="778" y="144" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">stack</text>
+    <text x="862" y="144" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">: Go • Linux NetNS • AWS • Kafka</text>
+
+    <text x="778" y="166" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">throughput</text>
+    <text x="862" y="166" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">: 300K+ pps  (&lt;8ms p99)</text>
+
+    <text x="778" y="188" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">scale</text>
+    <text x="862" y="188" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">: 1000+ tenants | 5M+ alerts/day</text>
+
+    <text x="778" y="210" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">ha_sla</text>
+    <text x="862" y="210" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">: 99.99%  (&lt;3s VRRP failover)</text>
+
+    <line x1="778" y1="228" x2="1130" y2="228" stroke="#1E293B" stroke-width="1"/>
+    <text x="778" y="252" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">●</text>
+    <text x="794" y="252" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">status: building resilient systems</text>
+  </g>
+
+  <!-- Left Side Hero Content -->
+  <!-- Eyebrow Pill -->
+  <rect x="56" y="46" width="290" height="28" rx="14" fill="#0F223A" stroke="#1E4B7A" stroke-width="1"/>
+  <circle cx="74" cy="60" r="4.5" fill="#10B981"/>
+  <text x="88" y="64.5" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8">SYSTEMS • SECURITY • CLOUD</text>
+
+  <!-- Main Name -->
+  <text x="56" y="136" fill="url(#nameGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">Prabhat Ranjan</text>
+
+  <!-- Subtitle -->
+  <text x="56" y="176" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Senior Backend &amp; Security Platform Engineer</text>
+
+  <!-- Focus Line -->
+  <text x="56" y="206" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">Golang  •  Distributed Systems  •  NGFW / Linux Networking  •  AWS</text>
+
+  <!-- Metric Pills -->
+  <g transform="translate(56, 232)">
+    <rect x="0" y="0" width="132" height="36" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="14" y="23" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">300K+ PPS</text>
+
+    <rect x="144" y="0" width="156" height="36" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="158" y="23" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">1000+ TENANTS</text>
+
+    <rect x="312" y="0" width="166" height="36" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="326" y="23" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">5M+ ALERTS/DAY</text>
+
+    <rect x="490" y="0" width="136" height="36" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="504" y="23" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">$2M+ SAVED</text>
+  </g>
+</svg>
