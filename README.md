@@ -109,6 +109,29 @@ var Prabhat = Engineer{
 
 ---
 
+### 📈 TradeFlash — Quantitative Trading & Research Platform *(Private Flagship)*
+
+End-to-end multi-asset systematic trading, backtesting, and risk-management platform built from scratch for Indian derivatives (`NSE` / `BSE` index options), commodities (`MCX`), and equities.
+
+| Layer | Capabilities & Engineering Highlights |
+| :--- | :--- |
+| **Tick & Bar Research Engine** | `DuckDB` + Parquet 1-minute option-chain backtester (**246M+ rows** across 5 years of NIFTY, BANKNIFTY, SENSEX) with exact STT, GST, exchange fee, and `0.5%–1.0%` slippage modeling |
+| **Systematic Strategy Sleeves** | **18 automated strategies** across uncorrelated sleeves: `0-DTE` / `1-DTE` hedged option selling, macro-event volatility strangles, intraday ORB & BTST momentum, MCX commodity trend, and equity factor/relative-strength rotation |
+| **Execution & Broker Gateway** | Unified `DEMO` / `LIVE` execution microservice (`FastAPI` + `PostgreSQL` + WebSocket live tick feeds) with fail-closed order validation, wing-first hedge leg sequencing, and bounded transient retries |
+| **Risk Shields & Analytics** | Automated Volatility Risk Premium (`VRP`), Intraday Instability Shield, dynamic target-lock ratchets, real-time MTM & drawdown tracking, and automated Daily / Weekly / Monthly CSV/PDF/Email reporting |
+
+<details>
+<summary><b>🔬 Expand TradeFlash Quant & Systems Deep-Dive</b></summary>
+<br />
+
+- **Microservice Architecture:** Decoupled services for **Broker Gateway** (WebSocket quotes, order routing, scrip master), **Strategy Executor** (scheduled & event-driven F&O/MCX execution, live risk monitors), **Equity Scanner & Factor Engine** (Stage-2 multi-factor, 16W/52W Dual-RS, 5m intraday momentum, steep-curve institutional accumulation), and **React/TypeScript Analytics UI**.
+- **Research Rigor:** Out-of-sample validation, Monte Carlo & ex-outlier robustness checks, regime gating (`India VIX`, `20W/200D EMA`), and strict transaction-cost accounting before any strategy is promoted from research to forward paper/live execution.
+- **Safety-First Live Controls:** Single-source per-strategy `demo`/`live` routing, fail-closed exit guards (never desyncing DB state on broker rejection), idempotent slot locks, and automated `15:15 IST` intraday square-off.
+
+</details>
+
+---
+
 ### 💼 Experience
 
 | Role | Organization | Period | Focus |
