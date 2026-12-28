@@ -54,39 +54,39 @@
     <text x="794" y="96" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">whoami --verbose</text>
 
     <text x="778" y="122" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">role</text>
-    <text x="862" y="122" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">: Senior Backend &amp; Security Eng</text>
+    <text x="862" y="122" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">: Backend, Security &amp; Quant Eng</text>
 
     <text x="778" y="144" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">stack</text>
-    <text x="862" y="144" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">: Go • Linux NetNS • AWS • Kafka</text>
+    <text x="862" y="144" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">: Go • Python • DuckDB • Kafka</text>
 
     <text x="778" y="166" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">throughput</text>
     <text x="862" y="166" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">: 300K+ pps  (&lt;8ms p99)</text>
 
-    <text x="778" y="188" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">scale</text>
-    <text x="862" y="188" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">: 1000+ tenants | 5M+ alerts/day</text>
+    <text x="778" y="188" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">quant</text>
+    <text x="862" y="188" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">: tradeflash.online (18 algos)</text>
 
     <text x="778" y="210" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">ha_sla</text>
     <text x="862" y="210" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">: 99.99%  (&lt;3s VRRP failover)</text>
 
     <line x1="778" y1="228" x2="1130" y2="228" stroke="#1E293B" stroke-width="1"/>
     <text x="778" y="252" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">●</text>
-    <text x="794" y="252" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">status: building resilient systems</text>
+    <text x="794" y="252" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">status: building NGFW &amp; quant systems</text>
   </g>
 
   <!-- Left Side Hero Content -->
   <!-- Eyebrow Pill -->
-  <rect x="56" y="46" width="290" height="28" rx="14" fill="#0F223A" stroke="#1E4B7A" stroke-width="1"/>
+  <rect x="56" y="46" width="352" height="28" rx="14" fill="#0F223A" stroke="#1E4B7A" stroke-width="1"/>
   <circle cx="74" cy="60" r="4.5" fill="#10B981"/>
-  <text x="88" y="64.5" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8">SYSTEMS • SECURITY • CLOUD</text>
+  <text x="88" y="64.5" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.8">SYSTEMS • SECURITY • QUANT TRADING</text>
 
   <!-- Main Name -->
   <text x="56" y="136" fill="url(#nameGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">Prabhat Ranjan</text>
 
   <!-- Subtitle -->
-  <text x="56" y="176" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Senior Backend &amp; Security Platform Engineer</text>
+  <text x="56" y="176" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500">Senior Backend, Security &amp; Quant Systems Engineer</text>
 
   <!-- Focus Line -->
-  <text x="56" y="206" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">Golang  •  Distributed Systems  •  NGFW / Linux Networking  •  AWS</text>
+  <text x="56" y="206" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">Golang  •  Python  •  NGFW / Linux Networking  •  TradeFlash Quant</text>
 
   <!-- Metric Pills -->
   <g transform="translate(56, 232)">
@@ -99,7 +99,7 @@
     <rect x="312" y="0" width="166" height="36" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
     <text x="326" y="23" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">5M+ ALERTS/DAY</text>
 
-    <rect x="490" y="0" width="136" height="36" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="504" y="23" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">$2M+ SAVED</text>
+    <rect x="490" y="0" width="164" height="36" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+    <text x="504" y="23" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">246M+ 1M TICKS</text>
   </g>
 </svg>
