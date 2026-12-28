@@ -15,6 +15,9 @@
   <a href="https://github.com/drive-deep/drive-deep/blob/main/resume_prabhat.pdf">
     <img src="https://img.shields.io/badge/View-Resume-1E293B?style=for-the-badge&logo=github&logoColor=38BDF8" alt="View Resume" />
   </a>
+  <a href="https://tradeflash.online">
+    <img src="https://img.shields.io/badge/TradeFlash-Live%20Platform-7C3AED?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="TradeFlash Live Platform" />
+  </a>
   <a href="https://www.linkedin.com/in/prabhat-ranjan-47078414a">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -100,7 +103,7 @@ var Prabhat = Engineer{
       <p><code>Golang</code> <code>Kafka</code> <code>JWT</code> <code>Distributed Systems</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>📈 TradeFlash — Multi-Asset Quantitative Trading Platform</h4>
+      <h4>📈 <a href="https://tradeflash.online">TradeFlash — Multi-Asset Quantitative Trading Platform</a></h4>
       <p>End-to-end systematic trading &amp; research engine across NSE/BSE options, MCX commodities, and equities: 246M+ row 1-min <code>DuckDB</code> backtesting with realistic slippage/tax modeling, fail-closed WebSocket/REST execution, automated regime shields (VRP/Instability), and open-source building blocks (<a href="https://github.com/drive-deep/strategy-orchastrator">orchestrator</a> &amp; <a href="https://github.com/drive-deep/stock_market_analyzer">analyzer</a>).</p>
       <p><code>Python</code> <code>Golang</code> <code>DuckDB</code> <code>PostgreSQL</code> <code>WebSockets</code> <code>React</code></p>
     </td>
@@ -109,7 +112,7 @@ var Prabhat = Engineer{
 
 ---
 
-### 📈 TradeFlash — Quantitative Trading & Research Platform *(Private Flagship)*
+### 📈 [TradeFlash (`tradeflash.online`)](https://tradeflash.online) — Quantitative Trading & Research Platform
 
 End-to-end multi-asset systematic trading, backtesting, and risk-management platform built from scratch for Indian derivatives (`NSE` / `BSE` index options), commodities (`MCX`), and equities.
 
