@@ -180,7 +180,7 @@ End-to-end multi-asset systematic trading, backtesting, and risk-management plat
 ### 📈 GitHub Activity
 
 <p align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=drive-deep&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1526&title_color=38BDF8&icon_color=10B981&text_color=CBD5E1" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=drive-deep&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1526&title_color=38BDF8&icon_color=10B981&text_color=CBD5E1" alt="GitHub Stats" />
   <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=drive-deep&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1526&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
 </p>
 
