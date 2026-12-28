@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Prabhat Ranjan — Senior Backend & Security Platform Engineer" width="100%" />
+  <img src="./assets/banner.svg?v=2" alt="Prabhat Ranjan — Senior Backend & Security Platform Engineer" width="100%" />
 </p>
 
 <p align="center">
