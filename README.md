@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/drive-deep">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Architecting+Multi-Tenant+NGFW+%26+Cloud+Security+Platforms;Golang+%E2%80%A2+Linux+Networking+%E2%80%A2+Distributed+Systems+%E2%80%A2+AWS;300K%2B+PPS+Packet+Processing+%7C+5M%2B+Security+Alerts%2FDay;Zero-to-One+Systems+Builder+%7C+IIIT+Allahabad" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Architecting+Multi-Tenant+NGFW+%26+Cloud+Security+Platforms;Building+Multi-Asset+Quantitative+%26+Systematic+Trading+Systems;Golang+%E2%80%A2+Python+%E2%80%A2+Linux+Networking+%E2%80%A2+Distributed+Systems+%E2%80%A2+DuckDB;300K%2B+PPS+Packet+Engine+%7C+246M%2B+Row+1-Min+Options+Backtester;Zero-to-One+Systems+Builder+%7C+IIIT+Allahabad" alt="Typing SVG" />
   </a>
 </p>
 
@@ -40,8 +40,8 @@ type Engineer struct {
 
 var Prabhat = Engineer{
     Name:       "Prabhat Ranjan",
-    Focus:      []string{"Multi-Tenant NGFW", "Cloud SOAR SaaS", "Distributed Routing & HA", "Fintech Automation"},
-    Strengths:  []string{"Golang", "Linux Namespaces / nftables / FRR", "AWS", "Kafka / NATS JetStream", "Redis"},
+    Focus:      []string{"Multi-Tenant NGFW", "Cloud SOAR SaaS", "Distributed Routing & HA", "Quantitative & Systematic Trading"},
+    Strengths:  []string{"Golang", "Python", "Linux Namespaces / nftables / FRR", "DuckDB / Parquet", "Kafka / NATS JetStream", "Redis"},
     Scale:      "300K+ pps | 5TB+ daily traffic | 1000+ enterprise tenants | 5M+ alerts/day",
     Philosophy: "Fail-closed security, sub-millisecond hot paths, zero-downtime operations.",
 }
@@ -57,6 +57,7 @@ var Prabhat = Engineer{
 | **Multi-Tenant SOAR SaaS** | Re-architected single-tenant → multi-tenant cloud platform, **60% faster alerts** | **1000+ enterprises**, **5M+ alerts/day**, SOC 2 Type II, **$2M+ saved** |
 | **Real-Time Telemetry & Observability** | Built streaming telemetry + Prometheus/Grafana/Kafka stack, **8x faster MTTR** (`2h → 15m`) | **500K+ events/min**, `<500ms` full-text query latency |
 | **Enterprise Integrations & CI/CD** | Built **15+ security connectors** (Sentinel, CrowdStrike, Splunk, Palo Alto), **75% fewer deploy failures** | **$500K+ ARR**, Fortune 500 renewals, weekly → daily deploys |
+| **Quantitative Trading Platform (`TradeFlash`)** | Architected end-to-end multi-asset systematic trading & **246M+ row 1-min options backtester** (`NSE`/`BSE`/`MCX`) | **18 systematic strategies**, `DuckDB`/Parquet tick research, fail-closed WebSocket execution, real-time risk shields |
 
 ---
 
@@ -68,10 +69,10 @@ var Prabhat = Engineer{
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Languages** | `Golang (100K+ LOC)` • `Python` • `Bash` • `C++` |
+| **Languages** | `Golang (100K+ LOC)` • `Python` • `TypeScript` • `Bash` • `C++` |
 | **Backend & APIs** | `Gin` • `Fiber` • `Chi` • `FastAPI` • `gRPC` • `REST` • `WebSockets` • `GORM` |
 | **Networking & Security** | `Linux Namespaces` • `nftables / iptables` • `FRR (BGP / OSPF / RIP)` • `Keepalived (VRRP)` • `OAuth2 / JWT / mTLS` |
-| **Messaging & Data** | `NATS JetStream` • `Apache Kafka` • `Redis Cluster` • `PostgreSQL` • `MariaDB` • `DynamoDB` • `ManticoreSearch` |
+| **Messaging & Data** | `NATS JetStream` • `Apache Kafka` • `DuckDB / Parquet` • `Redis Cluster` • `PostgreSQL` • `MariaDB` • `ManticoreSearch` |
 | **Cloud & DevOps** | `AWS (Lambda, EC2, S3, EKS, Step Functions, API Gateway)` • `Docker` • `Kubernetes` • `Helm` • `Terraform` • `GitHub Actions` • `ArgoCD` |
 | **Observability** | `Prometheus` • `Grafana` • `Jaeger` • `Elasticsearch / Kibana` • `CloudWatch` |
 
@@ -99,9 +100,9 @@ var Prabhat = Engineer{
       <p><code>Golang</code> <code>Kafka</code> <code>JWT</code> <code>Distributed Systems</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>📈 <a href="https://github.com/drive-deep/strategy-orchastrator">Algorithmic Trading & Strategy Orchestrator</a></h4>
-      <p>Real-time market analysis and multi-strategy trading automation (<a href="https://github.com/drive-deep/strategy-orchastrator">orchestrator</a> &amp; <a href="https://github.com/drive-deep/stock_market_analyzer">analyzer</a>) with broker API integration and risk controls.</p>
-      <p><code>Golang</code> <code>Python</code> <code>Redis</code> <code>WebSockets</code></p>
+      <h4>📈 TradeFlash — Multi-Asset Quantitative Trading Platform</h4>
+      <p>End-to-end systematic trading &amp; research engine across NSE/BSE options, MCX commodities, and equities: 246M+ row 1-min <code>DuckDB</code> backtesting with realistic slippage/tax modeling, fail-closed WebSocket/REST execution, automated regime shields (VRP/Instability), and open-source building blocks (<a href="https://github.com/drive-deep/strategy-orchastrator">orchestrator</a> &amp; <a href="https://github.com/drive-deep/stock_market_analyzer">analyzer</a>).</p>
+      <p><code>Python</code> <code>Golang</code> <code>DuckDB</code> <code>PostgreSQL</code> <code>WebSockets</code> <code>React</code></p>
     </td>
   </tr>
 </table>
@@ -164,5 +165,5 @@ var Prabhat = Engineer{
 ---
 
 <p align="center">
-  <sub>Open to collaborating on high-throughput Go systems, network security, distributed architectures, and fintech automation.</sub>
+  <sub>Open to collaborating on high-throughput Go systems, network security, distributed architectures, and quantitative trading systems.</sub>
 </p>
