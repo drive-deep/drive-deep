@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./assets/banner-v2.svg" alt="Prabhat Ranjan — Senior Backend & Security Platform Engineer" width="100%" />
+  <a href="https://tradeflash.online">
+    <img src="./assets/banner-v3.svg" alt="Prabhat Ranjan — Senior Backend, Security & Quant Systems Engineer" width="100%" />
+  </a>
 </p>
 
 <p align="center">
@@ -60,7 +62,7 @@ var Prabhat = Engineer{
 | **Multi-Tenant SOAR SaaS** | Re-architected single-tenant → multi-tenant cloud platform, **60% faster alerts** | **1000+ enterprises**, **5M+ alerts/day**, SOC 2 Type II, **$2M+ saved** |
 | **Real-Time Telemetry & Observability** | Built streaming telemetry + Prometheus/Grafana/Kafka stack, **8x faster MTTR** (`2h → 15m`) | **500K+ events/min**, `<500ms` full-text query latency |
 | **Enterprise Integrations & CI/CD** | Built **15+ security connectors** (Sentinel, CrowdStrike, Splunk, Palo Alto), **75% fewer deploy failures** | **$500K+ ARR**, Fortune 500 renewals, weekly → daily deploys |
-| **Quantitative Trading Platform (`TradeFlash`)** | Architected end-to-end multi-asset systematic trading & **246M+ row 1-min options backtester** (`NSE`/`BSE`/`MCX`) | **18 systematic strategies**, `DuckDB`/Parquet tick research, fail-closed WebSocket execution, real-time risk shields |
+| **Quantitative Trading Platform (`TradeFlash`)** | Architected end-to-end multi-asset systematic trading & **246M+ row 1-min options backtester** (`NSE`/`BSE`/`MCX`) | **5Y 1-min options & equity backtests** (`6/6 yrs green`, `+28%–35%` equity CAGR, post-slippage/STT), fail-closed WebSocket execution |
 
 ---
 
@@ -119,9 +121,20 @@ End-to-end multi-asset systematic trading, backtesting, and risk-management plat
 | Layer | Capabilities & Engineering Highlights |
 | :--- | :--- |
 | **Tick & Bar Research Engine** | `DuckDB` + Parquet 1-minute option-chain backtester (**246M+ rows** across 5 years of NIFTY, BANKNIFTY, SENSEX) with exact STT, GST, exchange fee, and `0.5%–1.0%` slippage modeling |
-| **Systematic Strategy Sleeves** | **18 automated strategies** across uncorrelated sleeves: `0-DTE` / `1-DTE` hedged option selling, macro-event volatility strangles, intraday ORB & BTST momentum, MCX commodity trend, and equity factor/relative-strength rotation |
+| **Multi-Asset Research Sleeves** | Uncorrelated systematic strategies across index derivatives, macro-event volatility, commodity trend, and equity factor/momentum — all validated out-of-sample with realistic brokerage, STT, GST & slippage |
 | **Execution & Broker Gateway** | Unified `DEMO` / `LIVE` execution microservice (`FastAPI` + `PostgreSQL` + WebSocket live tick feeds) with fail-closed order validation, wing-first hedge leg sequencing, and bounded transient retries |
 | **Risk Shields & Analytics** | Automated Volatility Risk Premium (`VRP`), Intraday Instability Shield, dynamic target-lock ratchets, real-time MTM & drawdown tracking, and automated Daily / Weekly / Monthly CSV/PDF/Email reporting |
+
+#### 📊 Selected Backtested Strategy Highlights *(Post-Slippage, STT & Brokerage)*
+
+| Strategy Sleeve | Market & Data | Horizon | Key Backtest Metrics | Robustness |
+| :--- | :--- | :--- | :--- | :--- |
+| **Systematic Index Volatility Harvesting** | NSE / BSE Index Options (1-min) | `2021 – 2026` (5Y) | **PF `1.53 – 3.11`** • `63% – 76%` Win Rate | **6/6 years profitable**, regime-shielded |
+| **Index Momentum Breakout (Overnight)** | NSE / BSE Index Options (1-min) | `2021 – 2026` (5Y) | **PF `1.25 – 1.48`** • `1,600+` Trades | **6/6 years profitable**, survives `1%–2%` harsh slip |
+| **Macro-Catalyst Volatility Sleeve** | NSE Index Options (1-min) | `2024 – 2026` *(5Y X-val)* | **`+46.5%` XIRR** • **PF `13.99`** • `72%` WR | Minimal capital tie-up, ultra-low drawdown |
+| **Systematic Equity Factor & Accumulation** | NSE / BSE Equities (Daily) | `4 – 4.5 Years` | **`+28.5% – 35.2%` CAGR** • **PF `1.9 – 5.2`** | `17.2%` max DD (core), ex-outlier validated |
+
+<sub>*Proprietary entry/exit parameters, strike rules, and live risk thresholds are intentionally omitted. Live execution & analytics run on [tradeflash.online](https://tradeflash.online).*</sub>
 
 <details>
 <summary><b>🔬 Expand TradeFlash Quant & Systems Deep-Dive</b></summary>
