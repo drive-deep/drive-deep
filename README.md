@@ -58,7 +58,7 @@ var Prabhat = Engineer{
 
 | Domain | Headline Impact | Scale & Reliability |
 | :--- | :--- | :--- |
-| **Next-Gen Firewall (NGFW)** | Built zero-to-one (`50K+ LOC`), **5x throughput** (`60K → 300K pps`), **10x routing latency drop** | **50+ deployments**, `5TB+/day`, **99.99% HA** (`<3s` failover), **Rs. 20+ Cr** gov bids |
+| **Next-Gen Firewall (NGFW)** | Built zero-to-one, **5x throughput** (`60K → 300K pps`), **10x routing latency drop** | **50+ deployments**, `5TB+/day`, **99.99% HA** (`<3s` failover), **Rs. 20+ Cr** gov bids |
 | **Multi-Tenant SOAR SaaS** | Re-architected single-tenant → multi-tenant cloud platform, **60% faster alerts** | **1000+ enterprises**, **5M+ alerts/day**, SOC 2 Type II, **$2M+ saved** |
 | **Real-Time Telemetry & Observability** | Built streaming telemetry + Prometheus/Grafana/Kafka stack, **8x faster MTTR** (`2h → 15m`) | **500K+ events/min**, `<500ms` full-text query latency |
 | **Enterprise Integrations & CI/CD** | Built **15+ security connectors** (Sentinel, CrowdStrike, Splunk, Palo Alto), **75% fewer deploy failures** | **$500K+ ARR**, Fortune 500 renewals, weekly → daily deploys |
@@ -74,7 +74,7 @@ var Prabhat = Engineer{
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Languages** | `Golang (100K+ LOC)` • `Python` • `TypeScript` • `Bash` • `C++` |
+| **Languages** | `Golang` • `Python` • `TypeScript` • `Bash` • `C++` |
 | **Backend & APIs** | `Gin` • `Fiber` • `Chi` • `FastAPI` • `gRPC` • `REST` • `WebSockets` • `GORM` |
 | **Networking & Security** | `Linux Namespaces` • `nftables / iptables` • `FRR (BGP / OSPF / RIP)` • `Keepalived (VRRP)` • `OAuth2 / JWT / mTLS` |
 | **Messaging & Data** | `NATS JetStream` • `Apache Kafka` • `DuckDB / Parquet` • `Redis Cluster` • `PostgreSQL` • `MariaDB` • `ManticoreSearch` |
@@ -161,7 +161,7 @@ End-to-end multi-asset systematic trading, backtesting, and risk-management plat
 <br />
 
 #### **Wijungle — Senior Software Engineer** (`May 2025 – Present` • Gurugram)
-- **Zero-to-One NGFW Architect:** Solely designed and built a production-ready Next-Gen Firewall platform (`0 → 50K+ LOC`, `95%+` test coverage, `50+` enterprise deployments) enabling **Rs. 20+ crore** in government contract bids under *Make in India*.
+- **Zero-to-One NGFW Architect:** Solely designed and built a production-ready Next-Gen Firewall platform (`95%+` test coverage, `50+` enterprise deployments) enabling **Rs. 20+ crore** in government contract bids under *Make in India*.
 - **High-Throughput Data & Control Planes:** Built a `300K pps` packet processing engine (`<8ms` p99, **5x** speedup) handling `5TB+` daily traffic, Linux namespace multi-tenant isolation (`50+` VLOCs), and FRR dynamic routing (`BGP/OSPF/RIP`, `<100ms` convergence).
 - **Enterprise HA & Real-Time Telemetry:** Engineered active-standby HA via **NATS JetStream + Keepalived (VRRP)** (`<3s` failover, `99.99%` SLA, zero data loss) and a `500K+ events/min` telemetry pipeline using **Redis Cluster + ManticoreSearch**.
 
